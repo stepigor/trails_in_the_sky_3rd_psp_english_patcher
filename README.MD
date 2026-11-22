@@ -46,7 +46,7 @@ This repository contains code and numeric conversion recipes: offsets, mappings,
 
 ## ⚙️ Compatibility
 
-Testing in progress on **PSP-3000, CFW 6.61 ARK-4**.
+Tested on **PSP-3000, CFW 6.61 ARK-4** (complete game walkthrough).
 
 ## 📄 Third-party components and references
 
